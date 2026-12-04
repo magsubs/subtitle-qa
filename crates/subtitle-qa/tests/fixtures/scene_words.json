@@ -1,0 +1,32 @@
+{
+  "language": "en",
+  "segments": [
+    {"start": 1.0, "end": 2.6, "text": " The tide comes in at dawn.", "words": [
+      {"word": " The", "start": 1.05, "end": 1.2, "probability": 0.98},
+      {"word": " tide", "start": 1.2, "end": 1.5, "probability": 0.97},
+      {"word": " comes", "start": 1.5, "end": 1.8, "probability": 0.99},
+      {"word": " in", "start": 1.8, "end": 1.9, "probability": 0.99},
+      {"word": " at", "start": 1.9, "end": 2.0, "probability": 0.99},
+      {"word": " dawn.", "start": 2.0, "end": 2.4, "probability": 0.96}
+    ]},
+    {"start": 3.0, "end": 5.0, "text": " Pack the lamps, not the rope.", "words": [
+      {"word": " Pack", "start": 3.05, "end": 3.3, "probability": 0.95},
+      {"word": " the", "start": 3.3, "end": 3.4, "probability": 0.99},
+      {"word": " lamps,", "start": 3.4, "end": 3.8, "probability": 0.97},
+      {"word": " not", "start": 3.9, "end": 4.1, "probability": 0.96},
+      {"word": " the", "start": 4.1, "end": 4.2, "probability": 0.99},
+      {"word": " rope.", "start": 4.2, "end": 4.6, "probability": 0.95}
+    ]},
+    {"start": 6.0, "end": 7.0, "text": " Keep moving.", "words": [
+      {"word": " Keep", "start": 6.1, "end": 6.4, "probability": 0.93},
+      {"word": " moving.", "start": 6.4, "end": 6.9, "probability": 0.91}
+    ]},
+    {"start": 10.0, "end": 12.0, "text": " Ask Branna where she went.", "words": [
+      {"word": " Ask", "start": 10.05, "end": 10.3, "probability": 0.94},
+      {"word": " Branna", "start": 10.3, "end": 10.8, "probability": 0.22},
+      {"word": " where", "start": 10.8, "end": 11.0, "probability": 0.97},
+      {"word": " she", "start": 11.0, "end": 11.1, "probability": 0.98},
+      {"word": " went.", "start": 11.1, "end": 11.5, "probability": 0.96}
+    ]}
+  ]
+}

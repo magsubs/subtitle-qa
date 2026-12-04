@@ -1,0 +1,18 @@
+[workspace]
+resolver = "3"
+members = ["crates/subtitle-qa", "crates/subtitle-qa-cli"]
+exclude = ["vendor/whisper-candle-core"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/magsubs/subtitle-qa"
+authors = ["magsubs contributors"]
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"

@@ -1,0 +1,20 @@
+[package]
+name = "subtitle-qa"
+description = "Listening QA for subtitles: cross-check cues against ASR word timestamps and a vocal loudness envelope"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords = ["subtitles", "whisper", "asr", "srt", "qa"]
+categories = ["multimedia", "text-processing"]
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"

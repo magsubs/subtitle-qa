@@ -1,0 +1,15 @@
+1
+00:00:01,000 --> 00:00:02,600
+The tide comes in at dawn.
+
+2
+00:00:03,000 --> 00:00:05,000
+Pack the lamps and the rope.
+
+3
+00:00:08,000 --> 00:00:09,200
+Did you hear that?
+
+4
+00:00:10,000 --> 00:00:12,000
+Ask Brannagh where she went.
