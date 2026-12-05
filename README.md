@@ -158,6 +158,10 @@ point and measure on your own material.
 - **Garbage in, garbage out.** Results depend on the ASR's word timestamps and
   probabilities. Whisper word timing is approximate; the envelope only helps when it
   comes from a reasonably clean vocal stem.
+- **Very short utterances can slip through D6.** Stretches with less than about
+  0.3 s of voiced energy (a single short shout such as `Duck!`) fall below the
+  default `gap_min_s` and are not reported or re-decoded. Lower it in
+  `ListeningLimits` if you need them, at the cost of more noise hits.
 - **No decoding of compressed audio.** The WAV reader takes 16-bit PCM only; convert
   with e.g. `ffmpeg -i in.mkv -ac 1 -ar 16000 -c:a pcm_s16le vocals16k.wav`.
 - **`recover` downloads model weights** from the Hugging Face Hub on first use and is
@@ -181,8 +185,16 @@ Licensed under either of
 - Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
 - MIT license ([LICENSE-MIT](LICENSE-MIT))
 
-at your option. Vendored third-party code keeps its own license; see
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+at your option. This applies to the code written for this project
+(`crates/`, `examples/`, and the repository tooling).
+
+**Third-party code is not relicensed.** `vendor/whisper-candle-core` is a copy of
+third-party code under its own MIT license; its copyright belongs to its original
+authors, not to magsubs contributors. Parts of it derived from
+[openai/whisper](https://github.com/openai/whisper) (MIT) or
+[candle](https://github.com/huggingface/candle) (Apache-2.0 / MIT) keep those
+original licenses. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and
+[vendor/README.md](vendor/README.md).
 
 Unless you explicitly state otherwise, any contribution intentionally submitted for
 inclusion in the work by you, as defined in the Apache-2.0 license, shall be dual
